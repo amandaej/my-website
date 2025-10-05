@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Min Første Hjemmeside</title>
+  <link rel="stylesheet" href="style.css" />
+    <title>onclick Event</title>
+</head>
+<body>
+</head>
+<body>
+  <div class="topnav">
+    <a class="active" href="java.html">JavaScript</a>
+    <a href="index.html">Hjem</a>
+    <a href="om.html">Om</a>
+    <a href="applab.html">Applab</a>
+     <a href="nb.html">Niels Brock</a>
+  </div>
+
+<h2>1. Skift tekst ved klik på knap</h2>
+
+<button onclick="myFunction()">Click me</button>
+
+<p id="demo"></p>
+
+
+<h2>2. Skift baggrundsfarve</h2>
+
+<button onclick="skiftBaggrund()">Skift baggrundsfarve</button>
+
+
+<h2>3. Vis/Skjul et element</h2>
+
+<button onclick="visEllerSkjul()">Vis/Skjul tekst</button>
+
+<p id="mitAfsnit">Dette er et skjult afsnit, som kan vises og skjules med knappen.</p>
+
+
+<h2>4. Simpel tæller</h2>
+
+<p id="tæller">0</p>
+
+<button onclick="tælOp()">Tæl op</button>
+<button onclick="tælNed()">Tæl ned</button>
+
+
+<h2>5. Live tegnoptælling</h2>
+
+<input type="text" id="inputTegn" oninput="tælTegn()" placeholder="Skriv noget...">
+<p>Antal tegn: <span id="tegnAntal">0</span></p>
+
+<h2>6. Vis tekst fra inputfelt</h2>
+
+<input type="text" id="mitInput" placeholder="Skriv noget...">
+<button onclick="visTekst()">Vis tekst</button>
+<p id="output"></p>
+
+
+<script src="script.js"></script>
+</body>
+</html>
